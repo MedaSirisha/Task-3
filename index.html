@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartQuiz Program</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SmartQuiz Program</h1>
+    </header>
+
+    <main>
+        <section id="welcome-section">
+            <h2>Welcome to the SmartQuiz Program</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit">Login</button>
+            </form>
+        </section>
+
+        <section id="quiz-section">
+            <h2>Interactive JavaScript Quiz</h2>
+            <div id="quiz-container">
+                <div id="question"></div>
+                <div id="answers" class="answers"></div>
+                <button id="submit-btn" disabled>Submit Answer</button>
+            </div>
+            <div id="result"></div>
+        </section>
+
+        <section id="api-section">
+            
+            <div id="joke-container">
+                <p>Loading a joke...</p>
+            </div>
+            <button id="fetch-joke-btn">Fetch Another Joke</button>
+        </section>
+        
+    </main>
+    <script src="script.js"></script>
+
+</body>
+</html>
